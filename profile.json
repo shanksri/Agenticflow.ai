@@ -1,0 +1,27 @@
+{
+  "name": "Shashank Srivastava",
+  "email": "shashanksrivastava19112000@gmail.com",
+  "phone": "+91 9793332743",
+  "linkedin": "www.linkedin.com/in/shashank-srivastava-23a8b51b6",
+  "github": "https://github.com/shanksri",
+  "company": "Tata Consultancy Services",
+  "resume_path": "D:/projects/Agenticflow.ai/files/resume.pdf",
+  "notice_period": "Available to discuss",
+  "salary_expectation": "Negotiable",
+  "requires_sponsorship": false,
+  "motivation": "I enjoy building practical AI workflow tools that save teams time.",
+  "experience": "3 years building AI workflow automation",
+  "skills": [
+    "Python",
+    "LLMS",
+    "LangGraph",
+    "RAG"
+  ],
+  "location": "Gurgaon",
+  "role": "AI workflow builder",
+  "goals": [
+    "Design reliable agent workflows",
+    "Connect tools and nodes cleanly",
+    "Keep starter projects easy to extend"
+  ]
+}

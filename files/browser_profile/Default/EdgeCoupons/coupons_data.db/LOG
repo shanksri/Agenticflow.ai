@@ -1,0 +1,5 @@
+2026/04/27-23:07:12.315 97c8 Creating DB D:\projects\Agenticflow.ai\files\browser_profile\Default\EdgeCoupons/coupons_data.db since it was missing.
+2026/04/27-23:07:12.323 97c8 Reusing MANIFEST D:\projects\Agenticflow.ai\files\browser_profile\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/04/27-23:07:12.516 8dc0 Level-0 table #5: started
+2026/04/27-23:07:12.522 8dc0 Level-0 table #5: 682121 bytes OK
+2026/04/27-23:07:12.523 8dc0 Delete type=0 #3
